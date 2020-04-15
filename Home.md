@@ -24,3 +24,13 @@ There is another argument: "check". This argument check the new controller showi
 NB: if you use, like in the e.g. below, both the arguments you have the same check (which will have the same effect).
 
 ![third example](https://i.ibb.co/wh4wMtD/pp-edu-check.png)
+
+
+
+# Other functions
+There are other two functions that tell you if a system is reachable or not and if a system is observable or not.
+Suppose to have the same system declared above:
+
+![other function](https://i.ibb.co/Vqs0Ckr/obs-reach.png)
+
+Here you have not the intermediate steps because are they are trivial.
