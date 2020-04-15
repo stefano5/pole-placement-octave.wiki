@@ -33,4 +33,4 @@ Suppose to have the same system declared above:
 
 ![other function](https://i.ibb.co/Vqs0Ckr/obs-reach.png)
 
-Here you have not the intermediate steps because are they are trivial.
+Here you don't have the intermediate steps because are they are trivial.
