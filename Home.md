@@ -12,7 +12,7 @@ Now, if you want just compute K:
 _PS: i use octave-cli without GUI inside vim. I'm a bad person, but this script should work anyway._
 
 ## Second example
-Suppose you have the same system above. Now you want see all the calculations. Just pass "edu" like third argument:
+Suppose you have the same system above. Now you want to see all the calculations. Just pass "edu" like fourth argument:
 
 ![second example](https://i.ibb.co/BnT3qqB/pp-edu.png)
 
